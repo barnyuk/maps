@@ -1,0 +1,25 @@
+# Виртуальные окружения Python
+.venv/
+venv/
+env/
+
+# Кэш и скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Настройки IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Сгенерированные отчеты и изображения (чтобы не засорять репозиторий)
+*.docx
+*.png
+*.jpg
+*.jpeg
+
+# Временные файлы Excel и ОС
+~$*.xlsx
+.DS_Store
+Thumbs.db
